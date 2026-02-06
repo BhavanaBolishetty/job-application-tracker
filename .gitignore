@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pyc
+data/job_tracker.db
+.env
