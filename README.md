@@ -41,23 +41,26 @@ job-app-tracker/
 ```
 
 ##  Installation & Run
-
+```
 1. Clone repository
-```bash
+   
 git clone https://github.com/BhavanaBolishetty/job-application-tracker.git
-
 cd job-app-tracker
 
 2. Create virtual environment
+   
 python -m venv venv
 venv\Scripts\activate   # Windows
 
 3️. Install dependencies
+
 pip install -r requirements.txt
 
 4️. Run the app
+
 streamlit run tracker.py
 
+```
 📧 Email Alerts
 
 The app sends follow-up reminders via email for due applications.
